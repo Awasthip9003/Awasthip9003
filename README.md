@@ -1,6 +1,39 @@
 # 💫 About Me:
-Full-Stack Developer | Experienced in building scalable Frontend & Backend solutions. Focused on clean architecture, performance optimization, and impactful software engineering.
+# Hi there, I'm Awasthi Pradeep 👋
 
+**MCA Graduate | Android (Kotlin) & Web Developer (TypeScript, HTML5, CSS3, JS)**  
+📍 Latur, Maharashtra, India | 💼 Open for **Remote / Work-From-Home** & **Freelance Projects**
+
+---
+
+### 🚀 About Me
+- 🎓 **Master of Computer Applications (MCA)** — 2023
+- 📱 Building practical **Android applications** using **Kotlin**
+- 🌐 Developing responsive **web applications & business websites** using **TypeScript, JavaScript, HTML5 & CSS3**
+- 🔍 Actively looking for **Remote Software/Web Developer**, **QA Testing**, and **Freelance Website** opportunities
+
+---
+
+### 🛠️ Tech Stack
+- **Mobile:** Kotlin, Android SDK, Android Studio
+- **Web:** TypeScript, JavaScript, HTML5, CSS3, Bootstrap
+- **Tools:** Git, GitHub, VS Code
+
+---
+
+### 📌 Featured Projects
+| Project | Tech Stack | Description |
+| :--- | :--- | :--- |
+| [**YogSanjiwani**](https://github.com/Awasthip9003/YogSanjiwani) | Kotlin, Android | Yoga & wellness Android application |
+| [**Swarvel_Reminder**](https://github.com/Awasthip9003/Swarvel_Reminder) | Kotlin, Android | Daily task & reminder Android application |
+| [**Saptpadi1**](https://github.com/Awasthip9003/Saptpadi1) | TypeScript, Web | Responsive matrimonial web application |
+| [**Shreeclasses**](https://github.com/Awasthip9003/Shreeclasses) | JavaScript, HTML/CSS | Website for an educational coaching institute |
+
+---
+
+### 📫 Connect With Me
+- **GitHub:** [github.com/Awasthip9003](https://github.com/Awasthip9003)
+- **Available for:** Freelance Web/App Development, Remote Jobs & Online Computer Tutoring
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Awasthip1567) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:awasthip9003) 
