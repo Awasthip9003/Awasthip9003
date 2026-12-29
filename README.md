@@ -27,9 +27,7 @@
 | [**YogSanjiwani**](https://github.com/Awasthip9003/YogSanjiwani) | Kotlin, Android | Yoga & wellness Android application |
 | [**Swarvel_Reminder**](https://github.com/Awasthip9003/Swarvel_Reminder) | Kotlin, Android | Daily task & reminder Android application |
 | [**Saptpadi1**](https://github.com/Awasthip9003/Saptpadi1) | TypeScript, Web | Responsive matrimonial web application |
-| [**Shreeclasses**](https://github.com/Awasthip9003/Shreeclasses) | JavaScript, HTML/CSS | Website for an educational coaching institute |
 
----
 
 ### 📫 Connect With Me
 - **GitHub:** [github.com/Awasthip9003](https://github.com/Awasthip9003)
